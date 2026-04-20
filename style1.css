@@ -1,0 +1,65 @@
+/* styles.css */
+ /* Réinitialisation de quelques styles par défaut */
+ body, h1, h2, h3, p {
+    margin: 0;
+    padding: 0;
+    }
+    body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    }
+    /* Styles pour l'en-tête */
+    header {
+    background: #35424a;
+    color: #ffffff;
+    padding: 20px 0;
+    text-align: center;
+    }
+    nav ul {
+    list-style: none;
+    padding: 0;
+   }
+    nav ul li {
+    display: inline;
+    margin: 0 15px;
+    }
+    nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    }
+    /* Styles pour la section principale */
+    main {
+    padding: 20px;
+    }
+    .produits-aperçu {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    }
+    .produit {
+    background: #ffffff;
+   border: 1px solid #dddddd;
+    border-radius: 5px;
+    padding: 15px;
+    margin: 10px;
+    width: 30%; /* Ajustez la largeur selon vos besoins */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    .produit h3 {
+    color: #35424a;
+    }
+    .produit img {
+    max-width: 100%;
+    height: auto;
+    }
+    /* Styles pour le pied de page */
+    footer {
+    background: #35424a;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px 0;
+    position: relative;
+    bottom: 0;
+   width: 100%;
+    }

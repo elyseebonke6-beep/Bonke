@@ -1,0 +1,64 @@
+ul {
+    display: flex;
+    list-style: none;
+    padding: 10px; ;
+    margin: 5px;
+    position:center;
+    justify-content: space-around;
+    margin-left: -14pc;
+    background-color: gold;
+}
+ul li{
+    display: inline-block;
+}
+
+.barre-recherche{
+    width: 50%;
+    height: 30px;
+    padding: 50px;
+    margin: -10px;
+    border:none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.barre-recherche input[type="search"]{
+    width: 200%;
+    height: 60px;
+    padding: 30px;
+    margin: -10px;
+    border: none;
+    border-radius: 20px 0 0 20px;
+
+}
+.barre-recherche button[type="submit"]{
+    background-color:green;
+    width: 20%;
+    height: 40px;
+    padding: 30px;
+    border: none;
+    border-radius: 0 20px 20px 0;
+    color: #fff;
+    cursor: pointer;
+
+}
+                                                                                                                                                                                    
+   
+    
+
+ul li b{
+    margin-left: -35px;
+    color:green;
+}
+
+ul img{
+    width: 6pc;
+    height:6pc;
+    margin-right: -20px;
+    margin-left: -35px;
+    margin-top: -20px;
+}
+
+
+
+
